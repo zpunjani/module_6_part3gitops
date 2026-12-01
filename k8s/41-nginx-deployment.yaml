@@ -15,8 +15,6 @@ spec:
       labels:
         app: nginx
     spec:
-      imagePullSecrets:
-        - name: ghcr-creds
       containers:
         - name: nginx
           image: nginx:alpine

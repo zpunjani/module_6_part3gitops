@@ -14,8 +14,6 @@ spec:
       labels:
         app: transactions-sync
     spec:
-      imagePullSecrets:
-        - name: ghcr-creds
       containers:
         - name: syncer
           image: ghcr.io/zpunjani/module_6_part3-syncer:26f471d854d9a8f4ee6e06a100c0aaf00177c925
