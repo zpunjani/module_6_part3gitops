@@ -15,9 +15,11 @@ spec:
       labels:
         app: studentportfolio
     spec:
+      imagePullSecrets:
+        - name: ghcr-creds
       containers:
         - name: studentportfolio
-          image: ghcr.io/zpunjani/module_6_part3-studentportfolio:26f471d854d9a8f4ee6e06a100c0aaf00177c925
+          image: ghcr.io/zpunjani/module_6_part3-studentportfolio:6f4254a41647ab887423964fb15723649eb8e140
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
